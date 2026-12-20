@@ -1,0 +1,75 @@
+id,company,title,role_family,seniority
+4102635008,gracioushospitality,Assistant General Manager,frontline,manager
+4895156008,gracioushospitality,Chef De Cuisine,frontline,manager
+4822860008,gracioushospitality,Digital Marketing Internship,corporate,individual
+5148530008,gracioushospitality,Events Internship,corporate,individual
+4895162008,gracioushospitality,Executive Chef,frontline,manager
+5148525008,gracioushospitality,Finance/Accounting Internship,finance,individual
+4063233008,gracioushospitality,General Manager,frontline,manager
+5148528008,gracioushospitality,Marketing Internship,corporate,individual
+5137983008,gracioushospitality,Office Administrator,corporate,individual
+5148526008,gracioushospitality,Operations Internship,corporate,individual
+4750317008,gracioushospitality,Research and Development Sous Chef,frontline,manager
+5227205008,gracioushospitality,Sous Chef,frontline,manager
+5277472007,hellotend,Assistant Studio Manager,frontline,manager
+5169942007,hellotend,Associate Dentist PRN,clinical_professional,individual
+5169936007,hellotend,Associate Dentist PRN,clinical_professional,individual
+5169939007,hellotend,Associate Dentist PRN,clinical_professional,individual
+5169932007,hellotend,Associate Dentist PRN,clinical_professional,individual
+5216365007,hellotend,Associate / Lead Dentist,clinical_professional,individual
+5142829007,hellotend,Associate / Lead Dentist,clinical_professional,individual
+5142742007,hellotend,Associate / Lead Dentist - $10k Sign-On Bonus,clinical_professional,individual
+5142822007,hellotend,Associate / Lead Dentist - $15k Sign-On Bonus,clinical_professional,individual
+5142805007,hellotend,Associate / Lead Dentist - $15k Sign-On Bonus,clinical_professional,individual
+5142764007,hellotend,Associate / Lead Dentist - $15k Sign-On Bonus,clinical_professional,individual
+5215156007,hellotend,Dental Assistant / Hygiene Assistant,frontline,individual
+5204602007,hellotend,Dental Assistant / Hygiene Assistant,frontline,individual
+5287600007,hellotend,Hygienist,frontline,individual
+5287510007,hellotend,Hygienist,frontline,individual
+5287553007,hellotend,Hygienist,frontline,individual
+5287566007,hellotend,Hygienist,frontline,individual
+5287576007,hellotend,Hygienist,frontline,individual
+5146260007,hellotend,Managing Clinical Director,clinical_professional,director
+5251741007,hellotend,Oral Surgeon,clinical_professional,individual
+5288633007,hellotend,Sr. Treatment Coordinator,frontline,individual
+5287680007,hellotend,Studio Manager,frontline,manager
+5478534008,hobaica,Client Services Representative,frontline,individual
+5464367008,hobaica,Comfort Advisor,corporate,individual
+4606657008,hobaica,"Customer Service, Dispatch, and Sales",frontline,individual
+4606656008,hobaica,Early Career- HVAC & Plumbing,not_a_role,individual
+5454339008,hobaica,Electrical Service Technician,frontline,individual
+4606655008,hobaica,"Experienced HVAC, Plumbing Technicians & Installers – Join Our Talent Network!",not_a_role,individual
+5453365008,hobaica,HVAC Install Lead,frontline,individual
+5475892008,hobaica,HVAC Maintenance Trainee,frontline,individual
+5412788008,hobaica,HVAC Service Technician,frontline,individual
+5481704008,hobaica,Licensed Electrical Service Technician,frontline,individual
+5424697008,hobaica,Plumbing Installer,frontline,individual
+5482206008,hobaica,Plumbing Service Technician,frontline,individual
+5223018007,matherintysons,Assistant Restaurant Manager,frontline,manager
+5146557007,matherintysons,Barback,frontline,individual
+5173686007,matherintysons,Building Engineer,frontline,individual
+5132968007,matherintysons,Cook,frontline,individual
+5212182007,matherintysons,Host,frontline,individual
+5238728007,matherintysons,Kokua Server,frontline,individual
+5234457007,matherintysons,Lead Host,frontline,individual
+5249525007,matherintysons,Lobby Receptionist,frontline,individual
+5225304007,matherintysons,Pastry Cook,frontline,individual
+5246007007,matherintysons,RN (Full-Time),frontline,individual
+5227843007,matherintysons,Server,frontline,individual
+5028366007,matherintysons,Server Assistant,frontline,individual
+5174252007,matherintysons,Utility Steward,frontline,individual
+8910048002,shinolaretail,Shinola Barista - Detroit - Canfield - PT,frontline,individual
+8839023002,shinolaretail,Shinola Retail Key Holder - Ann Arbor,frontline,individual
+8583982002,shinolaretail,Shinola Retail Key Holder - Boston - PT,frontline,individual
+8790722002,shinolaretail,Shinola Retail Key Holder - Great Lakes Crossing Outlets,frontline,individual
+8938416002,shinolaretail,Shinola Retail Key Holder - LA - Venice,frontline,individual
+8877817002,shinolaretail,Shinola Retail Seasonal Sales Associate - Ann Arbor,frontline,individual
+8881706002,shinolaretail,Shinola Retail Seasonal Sales Associate - Boston,frontline,individual
+8878073002,shinolaretail,Shinola Retail Seasonal Sales Associate - Canfield,frontline,individual
+8881801002,shinolaretail,Shinola Retail Seasonal Sales Associate - Chicago - Rush St,frontline,individual
+8944923002,shinolaretail,Shinola Retail Seasonal Sales Associate - DC,frontline,individual
+8878089002,shinolaretail,Shinola Retail Seasonal Sales Associate - Grand Rapids Downtown,frontline,individual
+8878099002,shinolaretail,Shinola Retail Seasonal Sales Associate - Great Lakes Outlet - Auburn Hills,frontline,individual
+8881647002,shinolaretail,Shinola Retail Seasonal Sales Associate - San Francisco,frontline,individual
+8881791002,shinolaretail,Shinola Retail Seasonal Sales Associate - Tysons Corner,frontline,individual
+8878084002,shinolaretail,Shinola Retail Seasonal Sales Associate - Woodward,frontline,individual

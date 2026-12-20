@@ -1,0 +1,28 @@
+name: Signal Desk tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Python tests
+        run: python -m unittest discover -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build, type-check and test the demo
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund
+          npm run build
+          npm run typecheck
+          git diff --exit-code docs/app.js tests/js/score.cjs
+          npm install --ignore-scripts --no-save --no-audit jsdom@26.1.0
+          npm test

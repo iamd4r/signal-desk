@@ -1,0 +1,405 @@
+id,company,title,role_family,seniority
+5752052004,amarok,Account Executive,corporate,individual
+5761023004,amarok,Construction Subcontractor,not_a_role,individual
+6219268004,amarok,Digital Marketing Specialist,corporate,individual
+6251417004,amarok,Field Service Technician,frontline,individual
+6188651004,amarok,Field Service Technician,frontline,individual
+6232116004,amarok,Field Service Technician,frontline,individual
+6254510004,amarok,Field Service Technician,frontline,individual
+4713894004,amarok,General Application,not_a_role,individual
+6210029004,amarok,National Account Director,corporate,individual
+6267610004,amarok,Outside Sales Development Representative,corporate,individual
+6271166004,amarok,Outside Sales Development Representative,corporate,individual
+6242585004,amarok,Outside Sales Development Representative,corporate,individual
+6209514004,amarok,Regional Account Executive,corporate,individual
+6242606004,amarok,Regional Account Executive,corporate,individual
+6254122004,amarok,Regional Account Executive,corporate,individual
+6263772004,amarok,Regional Account Executive,corporate,individual
+6233345004,amarok,"Regional Account Executive, Inside Sales",corporate,individual
+6232606004,amarok,Resale & Takeover Account Executive,corporate,individual
+4669169006,boulevard,"Director of Engineering, Cloud & Reliability",corporate,director
+4696541006,boulevard,"Director of Engineering, Data",corporate,director
+4597174006,boulevard,"Engineering Manager, Product Engineering",corporate,manager
+4706739006,boulevard,Event Marketing Manager,corporate,individual
+4711825006,boulevard,GTM Engineer,corporate,individual
+4712465006,boulevard,Lead IT Systems Engineer,corporate,individual
+4708621006,boulevard,Onboarding Manager,corporate,individual
+4718595006,boulevard,Risk Analyst II,corporate,individual
+4717988006,boulevard,Sales Development Representative,corporate,individual
+4690572006,boulevard,Senior Product Manager - Commerce,corporate,individual
+4699330006,boulevard,"Senior Product Manager, AI Receptionist",corporate,individual
+4683617006,boulevard,"Senior Product Manager, Developer Ecosystem",corporate,individual
+4700762006,boulevard,"Senior Product Marketing Manager, Enterprise Segment",corporate,individual
+4715777006,boulevard,Staff Data Scientist,corporate,individual
+4712185006,boulevard,Support Operations Manager,corporate,manager
+5123762008,bythebayhealth,(LCSW) Social Work Educator,clinical_professional,individual
+5419927008,bythebayhealth,Bereavement Services Manager,clinical_professional,manager
+5444478008,bythebayhealth,Clinical Team Manager Bi-lingual (Cantonese),frontline,manager
+5458931008,bythebayhealth,Executive Assistant to the CEO,corporate,individual
+5284816008,bythebayhealth,Home Health Director (RN),frontline,director
+5409585008,bythebayhealth,Home Health RN,frontline,individual
+5394174008,bythebayhealth,Hospice & Palliative Care Physician,clinical_professional,individual
+5428956008,bythebayhealth,Hospice Aide,frontline,individual
+5376873008,bythebayhealth,Hospice Aide - Bi-lingual (CANTONESE),frontline,individual
+5433611008,bythebayhealth,Hospice Nurse Case Manager,frontline,individual
+5439985008,bythebayhealth,Hospice Provider Relations Liaison,corporate,individual
+5408921008,bythebayhealth,Intake/Information Coordinator,frontline,individual
+5457650008,bythebayhealth,Occupational Therapist,clinical_professional,individual
+5409620008,bythebayhealth,Palliative Care RN Manager,frontline,manager
+5409991008,bythebayhealth,Palliative LVN Intake Coordinator - HYBRID,frontline,individual
+5256265008,bythebayhealth,Part-Time Home Health LVN,frontline,individual
+5198750008,bythebayhealth,Part-time Physical Therapist,clinical_professional,individual
+5198770008,bythebayhealth,Part-time Physical Therapist,clinical_professional,individual
+5438079008,bythebayhealth,Patient Care Support Services Assistant,frontline,individual
+5457555008,bythebayhealth,Patient Care Support Services Assistant,frontline,individual
+5444632008,bythebayhealth,Pediatric Social Worker,clinical_professional,individual
+5198792008,bythebayhealth,Physical Therapist,clinical_professional,individual
+5262899008,bythebayhealth,Physical Therapist Assistant,frontline,individual
+5458959008,bythebayhealth,Program Manager,corporate,individual
+5379714008,bythebayhealth,Senior Director of Business Development – Napa/Solano Region,corporate,director
+5438107008,bythebayhealth,Weekend Per diem After-Hours Nurse,frontline,individual
+8893530002,day1academies,"Assistant Teacher (Float) (Part-time): Dallas, TX",frontline,individual
+8785973002,day1academies,"Assistant Teacher (Float) (Part-time): Everett, WA",frontline,individual
+8882453002,day1academies,"Assistant Teacher (Float) (Part-time): Houston, TX",frontline,individual
+8889482002,day1academies,"Assistant Teacher (Float) (Part-time): Kent, WA",frontline,individual
+8890208002,day1academies,"Assistant Teacher (Float): Houston, TX (limited term through April 2027)",frontline,individual
+8886343002,day1academies,"Assistant Teacher (Float): Renton, WA (limited term through April 2027)",frontline,individual
+8861717002,day1academies,"Food Service Assistant (Part-time): Dallas, TX",frontline,individual
+8870929002,day1academies,"Food Service Assistant (Part-time): Mesa, AZ",frontline,individual
+7428443002,day1academies,Join Our Talent Community,not_a_role,individual
+8590424002,day1academies,"Mentor Montessori Teacher: Seattle-Tacoma, WA",frontline,individual
+8879366002,day1academies,"Montessori Lead Teacher: Kent, WA",frontline,individual
+8784266002,day1academies,"Montessori Lead Teacher: Renton, WA",frontline,individual
+8843496002,day1academies,Senior Software Product Manager,corporate,individual
+7899871,gusto,"AI Operations Program Manager, Benefits",corporate,individual
+8119978,gusto,CX Business Intelligence Analyst,corporate,individual
+8353774,gusto,"Channel Partnerships Manager, Investor Ecosystems (VC & PE)",corporate,individual
+8241804,gusto,Compensation Partner,people_ops,individual
+7656216,gusto,"Data Scientist, Risk",corporate,individual
+8275011,gusto,Enhanced Due Diligence Investigations Analyst,corporate,individual
+7369003,gusto,Enterprise Application AI Engineer,corporate,individual
+8275021,gusto,Fraud Investigations Analyst,corporate,individual
+7773805,gusto,Future Opportunities: Channel Sales Experience,not_a_role,individual
+8001931,gusto,Future Opportunities: Early Career Sales Talent,not_a_role,individual
+7984008,gusto,Future Opportunities: Retirement Client Relationship Manager,not_a_role,individual
+8227773,gusto,Future Opportunities: Sales Onboarding Advocate,not_a_role,individual
+8001872,gusto,HR Consultant,people_ops,individual
+8350346,gusto,"HR Consultant, Ask An Expert",people_ops,individual
+8282084,gusto,Head of Gusto Controls,finance,executive
+8224182,gusto,Head of Marketing - Symmetry,corporate,executive
+8144242,gusto,"Head of Product, New Customer Experience",corporate,executive
+8158019,gusto,Head of Risk and Money Services,corporate,executive
+7905578,gusto,IT Internal Controls,corporate,individual
+8078212,gusto,Manager of Health Insurance Renewals Team,corporate,manager
+8268021,gusto,"Manager, Account Executive Platform Sales",corporate,manager
+8353794,gusto,"PEO Sales, Account Executive",corporate,individual
+8347750,gusto,"Partner Manager, Franchise",corporate,individual
+8189814,gusto,"Partner Manager, Gusto Pro",corporate,individual
+8180461,gusto,Payment Operations Analyst,corporate,individual
+8022501,gusto,Payment Operations Manager,corporate,manager
+8257482,gusto,People Tech Business Systems Analyst,people_ops,individual
+8203030,gusto,Premier Account Partner,corporate,individual
+8168848,gusto,"Principal Product Manager, Business Money – SMB Banking",corporate,individual
+8260099,gusto,"Principal Product Manager, HR Experiences",corporate,individual
+8142163,gusto,"Principal Product Manager, Payroll Platform",corporate,individual
+7868243,gusto,"Principal Product Manager, Unified Service Platform",corporate,individual
+8304582,gusto,"Product Counsel, Payroll and Fintech",corporate,individual
+8357701,gusto,"Product Marketing Lead, Business Insurance",corporate,individual
+8148547,gusto,Product Marketing Leader - Innovation & Experimentation,corporate,individual
+8205633,gusto,R&D Insights and Operations - Growth,corporate,individual
+8209666,gusto,Recruiting Operations and Transformation Lead,people_ops,individual
+8248374,gusto,Sales Engineer,corporate,individual
+8348189,gusto,Security Operations Analyst,corporate,individual
+8257877,gusto,Senior Commercial Lines Account Manager,corporate,individual
+8257865,gusto,Senior Commercial Lines Account Manager,corporate,individual
+8174849,gusto,Senior Compensation Manager,people_ops,individual
+7357545,gusto,"Senior Data Science Manager, Growth",corporate,manager
+8128422,gusto,Senior L&D Specialist,people_ops,individual
+7283301,gusto,"Senior Manager, Head of Sales Data Science & Analytics",corporate,manager
+8356810,gusto,"Senior Performance Marketing Manager, Paid Social",corporate,individual
+7254336,gusto,"Senior Product Design Manager, Payroll",corporate,manager
+7674093,gusto,"Senior Product Manager, Tax Payments and Filing",corporate,individual
+8346975,gusto,Senior Solution Architect,corporate,individual
+8013480,gusto,Senior Staff Engineer - Tax Platform Engineering,corporate,individual
+8244981,gusto,"Senior Staff Engineer, Expansion Experiences",corporate,individual
+6625049,gusto,"Senior Staff Product Designer, Finance",corporate,individual
+7942791,gusto,Senior Staff Software Engineer - Pricing and Packaging,corporate,individual
+8204399,gusto,"Senior Staff Software Engineer, Benefits",corporate,individual
+8168216,gusto,"Senior Staff Software Engineer, Gusto Agent & Partner Experiences (API)",corporate,individual
+7654934,gusto,"Senior Staff Software Engineer, Money Group",corporate,individual
+8346979,gusto,Solution Architect,corporate,individual
+8212233,gusto,Sr. Sales Operations Analyst,corporate,individual
+7168696,gusto,Staff Machine Learning Engineer - Risk,corporate,individual
+8281363,gusto,Staff Product Designer,corporate,individual
+8192093,gusto,"Staff Product Mobile Engineer, Business Money",corporate,individual
+8279911,gusto,"Staff Recruiter, Design & Specialized Tech",people_ops,individual
+8250243,gusto,"Staff Software Engineer, Cloud Infrastructure",corporate,individual
+7760341,gusto,"Staff Software Engineer, Core AI Platforms",corporate,individual
+8008696,gusto,"Staff Software Engineer, Core Products",corporate,individual
+8244957,gusto,"Staff Software Engineer, Expansion Experiences",corporate,individual
+8095028,gusto,"Staff Software Engineer, Gustie Assist",corporate,individual
+8039525,gusto,"Staff Software Engineer, HR Experience",corporate,individual
+8204403,gusto,"Staff Software Engineer, Invoicing and Billing",corporate,individual
+8244969,gusto,"Staff Software Engineer, PEO",corporate,individual
+7441084,gusto,"Staff Software Engineer, Payroll Platform",corporate,individual
+7943169,gusto,"Staff Software Engineer, Pricing and Packaging Engineering",corporate,individual
+7986047,gusto,"Staff Software Engineer, Retirement AI",corporate,individual
+8205075,gusto,"Staff Software Engineer, Retirement Financial Platform",corporate,individual
+8208422,gusto,"Staff Software Engineer, Solo",corporate,individual
+8039516,gusto,"Staff Software Engineer, Tax Accounts",corporate,individual
+7918214,gusto,"Staff Software Engineer, Tax Experiences",corporate,individual
+8144140,gusto,"Staff Software Engineer, Unified Services Platform",corporate,individual
+7833882,gusto,Summer Opportunities - Retirement Sales AE,corporate,individual
+8293217,gusto,Tax Resolution Advocate,corporate,individual
+8104180,gusto,WFM Capacity & Analytics Planner,corporate,individual
+8104224,gusto,WFM Resource Management & Analytics,corporate,individual
+8257486,gusto,Workday System Developer,people_ops,individual
+5503811008,habitathealth,Administrative Assistant,frontline,individual
+5509425008,habitathealth,Call Center Manager (Enrollment),corporate,manager
+5416033008,habitathealth,Certified Medical Assistant,frontline,individual
+5511490008,habitathealth,Contracts Manager (Junior Paralegal),corporate,individual
+5386711008,habitathealth,Data Product Manager,corporate,individual
+5413210008,habitathealth,"Director, Partner Operations",corporate,director
+5355963008,habitathealth,Forward-Deployed Engineer,corporate,individual
+5446436008,habitathealth,Functional Wellness Supervisor,frontline,manager
+5510573008,habitathealth,Growth Field Marketing Associate,corporate,individual
+5502837008,habitathealth,IT Support Manager,corporate,manager
+5505336008,habitathealth,Kitchen Coordinator,frontline,individual
+5501892008,habitathealth,Lead Quality and Compliance (RN or LVN Required),corporate,individual
+5501893008,habitathealth,Lead Quality and Compliance (RN or LVN Required),corporate,individual
+5500205008,habitathealth,Licensed Vocational Nurse (LVN),frontline,individual
+5505394008,habitathealth,Medi-Cal Eligibility Specialist,corporate,individual
+5433589008,habitathealth,Medical Assistant,frontline,individual
+4880857008,habitathealth,Our South LA team is always hiring!,not_a_role,individual
+5509231008,habitathealth,"Personal Care Attendant, Per Diem",frontline,individual
+5515117008,habitathealth,RN Care Manager,frontline,individual
+5462299008,habitathealth,"Recreational Therapist, PACE",clinical_professional,individual
+5388628008,habitathealth,Registered Dietitian,clinical_professional,individual
+5419380008,habitathealth,Registered Dietitian,clinical_professional,individual
+5502843008,habitathealth,"Registered Dietitian, Per Diem",clinical_professional,individual
+5509225008,habitathealth,"Senior Associate, Growth Operations",corporate,individual
+5507617008,habitathealth,Social Work Coordinator,clinical_professional,individual
+5507564008,habitathealth,Social Work Coordinator,clinical_professional,individual
+5462254008,habitathealth,"Social Work and Advocacy Supervisor, PACE",clinical_professional,manager
+4008723008,habitathealth,We're growing! Reach out with a little bit about yourself to join our Talent Community,not_a_role,individual
+5500140008,intowngolfclub,Bar,frontline,individual
+5278969008,intowngolfclub,Bartender,frontline,individual
+5463362008,intowngolfclub,Dining Room Manager,frontline,manager
+5495698008,intowngolfclub,Dishwasher/Steward,frontline,individual
+5495636008,intowngolfclub,Host/Hostess,frontline,individual
+5492544008,intowngolfclub,Line Cook,frontline,individual
+5452849008,intowngolfclub,Line Cook,frontline,individual
+5486480008,intowngolfclub,Line Cook,frontline,individual
+5466095008,intowngolfclub,Server - Nashville,frontline,individual
+5422167008,intowngolfclub,Server Assistant,frontline,individual
+5479262008,intowngolfclub,Server Assistant,frontline,individual
+5493744008,intowngolfclub,Server Assistant,frontline,individual
+5487103008,intowngolfclub,Sous Chef,frontline,manager
+5448439008,intowngolfclub,Sous Chef,frontline,manager
+6191842004,jennikayne,Assistant Store Manager (Full Time) - Woodbury Common,frontline,manager
+6219779004,jennikayne,Assistant Store Manager - (Full Time) - Madison,frontline,manager
+6209005004,jennikayne,Driver,frontline,individual
+6220077004,jennikayne,"Esthetician – The Oak Spa, Malibu",frontline,individual
+6211416004,jennikayne,HR Business Partner,people_ops,individual
+6146933004,jennikayne,LA Metro Area Manager,frontline,manager
+6114096004,jennikayne,Product Development & Production Associate,corporate,individual
+6147524004,jennikayne,Sales Associate (Full Time) - Brentwood Apparel,frontline,individual
+6199316004,jennikayne,Sales Associate (Full Time) - Charleston,frontline,individual
+6220775004,jennikayne,Sales Associate (Full Time) - Charlotte,frontline,individual
+6208630004,jennikayne,Sales Associate (Full Time) - Chicago,frontline,individual
+6185498004,jennikayne,Sales Associate (Full Time) - Greenwich,frontline,individual
+6208933004,jennikayne,Sales Associate (Full Time) - Madison,frontline,individual
+6208627004,jennikayne,Sales Associate (Full Time) - Nashville,frontline,individual
+6221552004,jennikayne,Sales Associate (Full Time) - Palm Beach,frontline,individual
+6146934004,jennikayne,Sales Associate (Full Time) - Palo Alto,frontline,individual
+6191765004,jennikayne,Sales Associate (Full Time) - Philadelphia,frontline,individual
+6207265004,jennikayne,Sales Associate (Full Time) - West Hollywood,frontline,individual
+6191852004,jennikayne,Sales Associate (Full Time) - Woodbury Common,frontline,individual
+6221880004,jennikayne,Sales Associate (Part Time) - Atlanta,frontline,individual
+6217037004,jennikayne,Sales Associate (Part Time) - Boston,frontline,individual
+6178563004,jennikayne,Sales Associate (Part Time) - Brentwood,frontline,individual
+6178567004,jennikayne,Sales Associate (Part Time) - Brentwood Apparel,frontline,individual
+6184539004,jennikayne,Sales Associate (Part Time) - Carmel,frontline,individual
+6199189004,jennikayne,Sales Associate (Part Time) - Charleston,frontline,individual
+6210026004,jennikayne,Sales Associate (Part Time) - Charlotte,frontline,individual
+6208638004,jennikayne,Sales Associate (Part Time) - Chicago,frontline,individual
+6185499004,jennikayne,Sales Associate (Part Time) - Greenwich,frontline,individual
+6183173004,jennikayne,Sales Associate (Part Time) - Malibu | Oak Essentials,frontline,individual
+6147773004,jennikayne,Sales Associate (Part Time) - Montecito,frontline,individual
+6208624004,jennikayne,Sales Associate (Part Time) - Nashville,frontline,individual
+6141601004,jennikayne,Sales Associate (Part Time) - Newport,frontline,individual
+6191762004,jennikayne,Sales Associate (Part Time) - Philadelphia,frontline,individual
+6211415004,jennikayne,Sales Associate (Part Time) - Seattle,frontline,individual
+6191835004,jennikayne,Sales Associate (Part Time) - Woodbury Common,frontline,individual
+6208268004,jennikayne,Sales Associate - Apparel & Home (Full Time) - Montecito,frontline,individual
+6212598004,jennikayne,Seasonal Sales Associate (Part Time) - Brentwood,frontline,individual
+6212597004,jennikayne,Seasonal Sales Associate (Part Time) - Brentwood Home,frontline,individual
+6188558004,jennikayne,Seasonal Sales Associate (Part Time) - Madison,frontline,individual
+6185500004,jennikayne,Seasonal Sales Associate (Part Time) - Madison,frontline,individual
+6117823004,jennikayne,Sr. Director of Vendor Compliance,corporate,director
+6216884004,jennikayne,Store Manager - Denver,frontline,manager
+6221546004,jennikayne,Store Manager - Houston,frontline,manager
+6221562004,jennikayne,Store Manager - Palm Beach,frontline,manager
+6214615004,jennikayne,Store Manager - Palo Alto,frontline,manager
+6191788004,jennikayne,Store Manager - Woodbury Common,frontline,manager
+6211391004,jennikayne,"Vice President, Financial Planning & Analysis",finance,executive
+6146579004,jennikayne,Warehouse/Fulfillment Associate,frontline,individual
+6216897004,jennikayne,Warehouse/Fulfillment Associate,frontline,individual
+5970047004,nabis,Bronx Delivery Driver,frontline,individual
+6203062004,nabis,Cash Application Associate,finance,individual
+6224083004,nabis,Cash Ops - OAK,finance,individual
+6006509004,nabis,Class A CDL Driver,frontline,individual
+6181115004,nabis,Class B Driver,frontline,individual
+6216819004,nabis,Credit Analyst,finance,individual
+5995450004,nabis,Delivery Driver,frontline,individual
+6278340004,nabis,Delivery Driver - Oakland,frontline,individual
+6000132004,nabis,Delivery Driver - Reno,frontline,individual
+5970055004,nabis,Delivery Driver - Rochester,frontline,individual
+6208754004,nabis,Fleet & Facilities Custodial Associate,frontline,individual
+6221211004,nabis,Fleet & Facilities Site Supervisor,frontline,manager
+6271482004,nabis,Inbound & Inventory Supervisor,frontline,manager
+6269311004,nabis,Regional Sales Manager – Southern California,corporate,individual
+5921161004,nabis,Senior Operations Manager,corporate,manager
+5973824004,nabis,Warehouse Associate - Bronx,frontline,individual
+5973815004,nabis,Warehouse Associate - Rochester,frontline,individual
+6278570004,nabis,Warehouse Associate – 4-Day Workweek (Woodlake),frontline,individual
+5984563004,nabis,Warehouse Associate- LA,frontline,individual
+4417557009,tpreducationllc,Arizona ESA Sales & Enrollment Specialist,corporate,individual
+4512105009,tpreducationllc,"Client Success Manager, K-12 Programs",corporate,individual
+4305875009,tpreducationllc,College Admissions Counselor,corporate,individual
+4375531009,tpreducationllc,Corporate Talent Community,not_a_role,individual
+4221932009,tpreducationllc,"Director, Financial Planning & Analysis",finance,director
+4399190009,tpreducationllc,"Director, Marketing Analytics",corporate,director
+4479492009,tpreducationllc,Instructional Specialist,corporate,individual
+4479495009,tpreducationllc,Learning and Development Specialist,people_ops,individual
+4514406009,tpreducationllc,Revenue Operations Specialist,corporate,individual
+4259796009,tpreducationllc,"Senior Manager, Institutional Markets",corporate,manager
+5461508008,veritasvetpartners,Client Experience Representative - Dayshift,frontline,individual
+5455599008,veritasvetpartners,Client Experience Representative - Swing,frontline,individual
+5423157008,veritasvetpartners,Client Experience Representative- Swing,frontline,individual
+5450073008,veritasvetpartners,Client Services Supervisor,frontline,manager
+5435320008,veritasvetpartners,Denver Veterinary Specialists - Surgery & Anesthesia Veterinary Technician,frontline,individual
+5447822008,veritasvetpartners,Diagnostic Imaging Technician,frontline,individual
+4480989008,veritasvetpartners,"Emergency Veterinarian - Woodbridge, NJ",clinical_professional,individual
+5279269008,veritasvetpartners,"Emergency Veterinarian- San Rafael, CA",clinical_professional,individual
+4491155008,veritasvetpartners,"Emergency Veterinarian- Tustin, CA",clinical_professional,individual
+4974041008,veritasvetpartners,Emergency Veterinary Training Program,not_a_role,individual
+4964971008,veritasvetpartners,Externship Application,not_a_role,individual
+5466399008,veritasvetpartners,Instrument Technician,frontline,individual
+5325344008,veritasvetpartners,Licensed Veterinary Technician - Internal Medicine,frontline,individual
+5255222008,veritasvetpartners,Licensed Veterinary Technician - LVT,frontline,individual
+5461303008,veritasvetpartners,Licensed Veterinary Technician - PACU,frontline,individual
+5441514008,veritasvetpartners,Licensed Veterinary Technician- Emergency & Critical Care,frontline,individual
+5452706008,veritasvetpartners,Registered Veterinary Technician - Cardiology,frontline,individual
+5424971008,veritasvetpartners,Registered Veterinary Technician - Emergency & Critical Care,frontline,individual
+5367020008,veritasvetpartners,Registered Veterinary Technician - Internal Medicine,frontline,individual
+5419414008,veritasvetpartners,Registered Veterinary Technician - Ophthalmology,frontline,individual
+5284684008,veritasvetpartners,Registered Veterinary Technician - Radiation Oncology Anesthetist,frontline,individual
+5447873008,veritasvetpartners,Registered Veterinary Technician - Surgery & Anesthesia,frontline,individual
+5450271008,veritasvetpartners,Registered Veterinary Technician Supervisor,frontline,manager
+5439073008,veritasvetpartners,"Registered Veterinary Technicians - Specialty, ER & Critical Care",frontline,individual
+5413074008,veritasvetpartners,Registered Veterinary Technicians Supervisor,frontline,manager
+5462181008,veritasvetpartners,"Relief ER Veterinarian- Tustin, CA",clinical_professional,individual
+5433117008,veritasvetpartners,Specialty/ECC Veterinary Technicians - Part Time & Relief,frontline,individual
+5184338008,veritasvetpartners,Surgery Veterinary Assistants,frontline,individual
+5275747008,veritasvetpartners,Veritas Veterinary Partners Campus Ambassador,corporate,individual
+5288997008,veritasvetpartners,Veterinarian  Criticalist,clinical_professional,individual
+5459630008,veritasvetpartners,Veterinary Assistant,frontline,individual
+5464063008,veritasvetpartners,Veterinary Assistant,frontline,individual
+5407940008,veritasvetpartners,Veterinary Assistant - Emergency,frontline,individual
+5408721008,veritasvetpartners,Veterinary Assistant - Emergency & Critical Care,frontline,individual
+5458911008,veritasvetpartners,Veterinary Assistant - Neurology,frontline,individual
+5381296008,veritasvetpartners,Veterinary Assistant - Surgery,frontline,individual
+5447883008,veritasvetpartners,Veterinary Assistant - Surgery,frontline,individual
+5459605008,veritasvetpartners,Veterinary Assistant- Overnight,frontline,individual
+5217399008,veritasvetpartners,Veterinary Cardiologist,clinical_professional,individual
+5123408008,veritasvetpartners,Veterinary Cardiologist,clinical_professional,individual
+5076520008,veritasvetpartners,Veterinary Cardiologist,clinical_professional,individual
+5445266008,veritasvetpartners,Veterinary Client Care Representative,frontline,individual
+5435024008,veritasvetpartners,Veterinary Client Experience Representative,frontline,individual
+5184373008,veritasvetpartners,Veterinary Client Service Representative,frontline,individual
+5421893008,veritasvetpartners,Veterinary Coordinator - Internal Medicine,frontline,individual
+4481206008,veritasvetpartners,Veterinary Criticalist,clinical_professional,individual
+4491291008,veritasvetpartners,Veterinary Criticalist,clinical_professional,individual
+5419283008,veritasvetpartners,Veterinary Dentist-PESCM,clinical_professional,individual
+4488411008,veritasvetpartners,Veterinary Dermatologist,clinical_professional,individual
+5076484008,veritasvetpartners,Veterinary Dermatologist,clinical_professional,individual
+4488433008,veritasvetpartners,Veterinary Dermatologist,clinical_professional,individual
+4481511008,veritasvetpartners,Veterinary Internist,clinical_professional,individual
+4481263008,veritasvetpartners,Veterinary Internist,clinical_professional,individual
+4481343008,veritasvetpartners,Veterinary Internist,clinical_professional,individual
+4979816008,veritasvetpartners,Veterinary Internist,clinical_professional,individual
+4810583008,veritasvetpartners,Veterinary Internist,clinical_professional,individual
+5286359008,veritasvetpartners,Veterinary Internist,clinical_professional,individual
+5315545008,veritasvetpartners,Veterinary Internist,clinical_professional,individual
+4485844008,veritasvetpartners,Veterinary Medical Oncologist,clinical_professional,individual
+5270312008,veritasvetpartners,Veterinary Neurologist,clinical_professional,individual
+4481301008,veritasvetpartners,Veterinary Neurologist,clinical_professional,individual
+5464066008,veritasvetpartners,Veterinary Nursing Care,frontline,individual
+5051277008,veritasvetpartners,Veterinary Ophthalmologist,clinical_professional,individual
+5407053008,veritasvetpartners,Veterinary Partnership Advocate,corporate,individual
+4481322008,veritasvetpartners,Veterinary Radiologist,clinical_professional,individual
+4492927008,veritasvetpartners,Veterinary Surgeon,clinical_professional,individual
+4491160008,veritasvetpartners,Veterinary Surgeon,clinical_professional,individual
+5249735008,veritasvetpartners,Veterinary Technician,frontline,individual
+5249637008,veritasvetpartners,Veterinary Technician,frontline,individual
+5464180008,veritasvetpartners,Veterinary Technician - Anesthesia,frontline,individual
+5459584008,veritasvetpartners,Veterinary Technician - Cardiology,frontline,individual
+5464186008,veritasvetpartners,Veterinary Technician - Dentistry,frontline,individual
+5435059008,veritasvetpartners,Veterinary Technician - Emergency,frontline,individual
+5325442008,veritasvetpartners,Veterinary Technician - Emergency & Critical Care,frontline,individual
+5430571008,veritasvetpartners,Veterinary Technician - General Practice,frontline,individual
+5453558008,veritasvetpartners,Veterinary Technician - Neurology,frontline,individual
+5249748008,veritasvetpartners,Veterinary Technician - Neurology,frontline,individual
+5457507008,veritasvetpartners,Veterinary Technician - Oncology,frontline,individual
+5452695008,veritasvetpartners,Veterinary Technician - Oncology,frontline,individual
+5239340008,veritasvetpartners,Veterinary Technician - Ophthalmology,frontline,individual
+5249753008,veritasvetpartners,Veterinary Technician - Overnight,frontline,individual
+5376410008,veritasvetpartners,Veterinary Technician - Overnight,frontline,individual
+5464189008,veritasvetpartners,Veterinary Technician - Overnight,frontline,individual
+5435080008,veritasvetpartners,Veterinary Technician - Part time,frontline,individual
+5464194008,veritasvetpartners,Veterinary Technician - Radiology,frontline,individual
+5466382008,veritasvetpartners,Veterinary Technician - Rehab,frontline,individual
+5453561008,veritasvetpartners,"Veterinary Technician - Specialty, ER & Critical Care",frontline,individual
+5325445008,veritasvetpartners,Veterinary Technician - Surgery & Anesthesia,frontline,individual
+5464196008,veritasvetpartners,Veterinary Technician - Swing,frontline,individual
+5452732008,veritasvetpartners,Veterinary Technician – Internal Medicine,frontline,individual
+5452742008,veritasvetpartners,Veterinary Technician – Neurology,frontline,individual
+5464192008,veritasvetpartners,Veterinary Technician – Radiation Oncology,frontline,individual
+5418258008,veritasvetpartners,Veterinary Technicians - Specialty & Critical Care,frontline,individual
+4694930006,zipcolimited,Account Growth Manager (VIC),corporate,individual
+4711504006,zipcolimited,Assistant General Counsel,corporate,individual
+4692163006,zipcolimited,"Associate Director, Fraud and Disputes Operations Strategy",corporate,director
+4702589006,zipcolimited,Business Process Manager,corporate,individual
+4700711006,zipcolimited,Company Secretary,corporate,individual
+4696060006,zipcolimited,Compliance Advisory Manager,corporate,individual
+4556215006,zipcolimited,Customer Experience Specialist,frontline,individual
+4598925006,zipcolimited,Customer Experience Specialist (casual),frontline,individual
+4699062006,zipcolimited,Director of Growth & Customer Analytics,corporate,director
+4660173006,zipcolimited,"Director, Credit & Enterprise Risk Advisory",corporate,director
+4694956006,zipcolimited,"Director, Engineering – Merchant & Payments",corporate,director
+4711588006,zipcolimited,"Director, Strategic Operations for US CEO",corporate,director
+4627696006,zipcolimited,"Director, US Strategic Partnerships",corporate,director
+4711157006,zipcolimited,Group Product Manager (Direct-to-consumer),corporate,manager
+4692049006,zipcolimited,IT Operations Engineer,corporate,individual
+4696233006,zipcolimited,"Manager, Liquidity, Funding & Reporting",finance,manager
+4415833006,zipcolimited,Not Seeing the Right Role? Join Our Talent Community!,not_a_role,individual
+4713920006,zipcolimited,Program Director,corporate,director
+4714311006,zipcolimited,Senior AI Engineer - Model Selection and Orchestration,corporate,individual
+4712784006,zipcolimited,"Senior Analyst, US Strategy & Corporate Development",corporate,individual
+4710305006,zipcolimited,"Senior Customer Experience Partner, Operations",corporate,individual
+4696276006,zipcolimited,"Senior Data Engineer, AI Platform",corporate,individual
+4694966006,zipcolimited,Senior Engineering Manager - Agentic Process & Self-Service,corporate,manager
+4674669006,zipcolimited,Senior Enterprise Account Executive,corporate,individual
+4688812006,zipcolimited,Senior GTM Systems Manager,corporate,individual
+4704837006,zipcolimited,"Senior Product Manager, Agentic Commerce",corporate,individual
+4695383006,zipcolimited,"Senior Product Manager, Customer Engagement & Digital Foundations",corporate,individual
+4703531006,zipcolimited,Senior Risk Analyst,corporate,individual
+4663080006,zipcolimited,Senior Security Platform Engineer,corporate,individual
+4711139006,zipcolimited,"Senior Software Engineer, Backend",corporate,individual
+4704000006,zipcolimited,Senior Technical Product Manager - Decisioning & Customer Identity,corporate,individual
+4696258006,zipcolimited,Senior Technical Product Manager - Underwriting Platform,corporate,individual
+4699030006,zipcolimited,"Sr. Director, Fraud & Abuse, US",corporate,director
+4706063006,zipcolimited,"Sr. Partner, Credit, Model & Fraud Risk Oversight",corporate,individual
+4711161006,zipcolimited,Staff Engineer,corporate,individual
+4711122006,zipcolimited,Technical Delivery Manager,corporate,individual

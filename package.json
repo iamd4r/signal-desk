@@ -1,0 +1,13 @@
+{
+  "name": "signal-desk-web",
+  "private": true,
+  "scripts": {
+    "build": "esbuild web/src/main.ts --bundle --format=iife --target=es2020 --outfile=docs/app.js && esbuild web/src/score.ts --format=cjs --outfile=tests/js/score.cjs",
+    "typecheck": "tsc --noEmit --strict --target es2020 --lib es2020,dom web/src/main.ts web/src/score.ts",
+    "test": "node --test tests/js/score.test.cjs tests/js/ui.test.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "typescript": "7.1.2"
+  }
+}

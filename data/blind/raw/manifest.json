@@ -1,0 +1,42 @@
+[
+  {
+    "token": "hobaica",
+    "company_name": "Hobaica Services",
+    "industry": "Home services (HVAC, plumbing, electrical)",
+    "jobs": 12,
+    "retrieved_note": "retrieved_at: 2026-11-28 01:37 UTC (stored copy)",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/hobaica/jobs"
+  },
+  {
+    "token": "hellotend",
+    "company_name": "Tend",
+    "industry": "Dental clinics",
+    "jobs": 22,
+    "retrieved_note": "retrieved_at: 2026-11-13 14:50 UTC (stored copy)",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/hellotend/jobs"
+  },
+  {
+    "token": "gracioushospitality",
+    "company_name": "Gracious Hospitality Management",
+    "industry": "Restaurants / hospitality",
+    "jobs": 12,
+    "retrieved_note": "retrieved_at: 2026-10-19 11:00 UTC (stored copy)",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/gracioushospitality/jobs"
+  },
+  {
+    "token": "matherintysons",
+    "company_name": "The Mather in Tysons",
+    "industry": "Senior living",
+    "jobs": 13,
+    "retrieved_note": "retrieved_at: 2026-09-26 13:18 UTC (stored copy)",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/matherintysons/jobs"
+  },
+  {
+    "token": "shinolaretail",
+    "company_name": "Shinola- Retail",
+    "industry": "Retail stores",
+    "jobs": 15,
+    "retrieved_note": "retrieved_at: 2026-11-26 10:07 UTC (stored copy)",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/shinolaretail/jobs"
+  }
+]

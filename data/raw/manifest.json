@@ -1,0 +1,98 @@
+[
+  {
+    "token": "gusto",
+    "company_name": "Gusto",
+    "industry": "payroll and HR software (approximate)",
+    "jobs": 83,
+    "retrieved_note": "stored copy retrieved 2026-11-08 02:49 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/gusto/jobs"
+  },
+  {
+    "token": "bythebayhealth",
+    "company_name": "By the Bay Health",
+    "industry": "hospice, palliative and home health care (approximate)",
+    "jobs": 26,
+    "retrieved_note": "stored copy retrieved 2026-10-21 02:21 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/bythebayhealth/jobs"
+  },
+  {
+    "token": "habitathealth",
+    "company_name": "Habitat Health",
+    "industry": "senior care / PACE healthcare services (approximate)",
+    "jobs": 28,
+    "retrieved_note": "stored copy retrieved 2026-12-19 21:25 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/habitathealth/jobs"
+  },
+  {
+    "token": "veritasvetpartners",
+    "company_name": "Veritas Veterinary Partners",
+    "industry": "veterinary specialty and emergency hospitals (approximate)",
+    "jobs": 93,
+    "retrieved_note": "stored copy retrieved 2026-10-29 13:56 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/veritasvetpartners/jobs"
+  },
+  {
+    "token": "nabis",
+    "company_name": "Nabis",
+    "industry": "cannabis wholesale distribution and logistics (approximate)",
+    "jobs": 19,
+    "retrieved_note": "stored copy retrieved 2026-12-07 13:27 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/nabis/jobs"
+  },
+  {
+    "token": "jennikayne",
+    "company_name": "Jenni Kayne",
+    "industry": "apparel and home retail (approximate)",
+    "jobs": 49,
+    "retrieved_note": "stored copy retrieved 2026-10-13 19:31 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/jennikayne/jobs"
+  },
+  {
+    "token": "intowngolfclub",
+    "company_name": "Intown Golf Club",
+    "industry": "hospitality: social club with golf simulators and restaurant (approximate)",
+    "jobs": 14,
+    "retrieved_note": "stored copy retrieved 2026-12-04 13:04 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/intowngolfclub/jobs"
+  },
+  {
+    "token": "zipcolimited",
+    "company_name": "Zip Co",
+    "industry": "fintech: buy now, pay later payments (approximate)",
+    "jobs": 36,
+    "retrieved_note": "stored copy retrieved 2026-09-29 01:18 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/zipcolimited/jobs"
+  },
+  {
+    "token": "boulevard",
+    "company_name": "Boulevard",
+    "industry": "SaaS: salon and spa business software (approximate)",
+    "jobs": 15,
+    "retrieved_note": "stored copy retrieved 2026-10-03 01:30 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/boulevard/jobs"
+  },
+  {
+    "token": "day1academies",
+    "company_name": "Day 1 Academies",
+    "industry": "early childhood education / Montessori preschools (approximate)",
+    "jobs": 13,
+    "retrieved_note": "stored copy retrieved 2026-10-16 09:55 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/day1academies/jobs"
+  },
+  {
+    "token": "tpreducationllc",
+    "company_name": "The Princeton Review",
+    "industry": "education: test prep and tutoring (approximate)",
+    "jobs": 10,
+    "retrieved_note": "stored copy retrieved 2026-11-23 22:51 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/tpreducationllc/jobs"
+  },
+  {
+    "token": "amarok",
+    "company_name": "AMAROK",
+    "industry": "commercial security services with field technicians (approximate)",
+    "jobs": 18,
+    "retrieved_note": "stored copy retrieved 2026-12-01 13:21 UTC",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/amarok/jobs"
+  }
+]

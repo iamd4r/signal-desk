@@ -1,0 +1,26 @@
+{
+  "dev": {
+    "n": 260,
+    "default_rule_rate": 0.2076923076923077,
+    "accuracy_when_rule_fired": 1.0,
+    "rule_fired": 206,
+    "accuracy_when_default": 1.0,
+    "defaulted": 54
+  },
+  "seen_test": {
+    "n": 144,
+    "default_rule_rate": 0.09722222222222222,
+    "accuracy_when_rule_fired": 1.0,
+    "rule_fired": 130,
+    "accuracy_when_default": 0.9285714285714286,
+    "defaulted": 14
+  },
+  "blind": {
+    "n": 74,
+    "default_rule_rate": 0.527027027027027,
+    "accuracy_when_rule_fired": 0.9428571428571428,
+    "rule_fired": 35,
+    "accuracy_when_default": 0.15384615384615385,
+    "defaulted": 39
+  }
+}
