@@ -1,0 +1,17 @@
+{
+  "_note": "Seller profile: a vendor of payroll, HR and workforce scheduling software for employers with hourly or multi-site staff. Weights are judgment calls, not fitted to outcomes; see README 'Scoring is not validated'.",
+  "suppress": {"gusto": "Payroll and HR software vendor: a competitor, not a prospect"},
+  "fit": {
+    "frontline_share": {"weight": 25, "full_at": 0.6},
+    "us_states": {"weight": 15, "full_at": 5},
+    "us_share": {"weight": 10, "full_at": 0.9}
+  },
+  "timing": {
+    "open_roles": {"weight": 15, "full_at": 40},
+    "people_ops_openings": {"weight": 12, "full_at": 2},
+    "hr_systems_hire": {"weight": 8},
+    "finance_leader_hire": {"weight": 10},
+    "frontline_manager_openings": {"weight": 5, "full_at": 4}
+  },
+  "tiers": {"A": 60, "B": 40}
+}

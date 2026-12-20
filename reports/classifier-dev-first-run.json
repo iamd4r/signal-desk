@@ -1,0 +1,228 @@
+{
+  "dev": {
+    "companies": [
+      "amarok",
+      "boulevard",
+      "bythebayhealth",
+      "gusto",
+      "intowngolfclub",
+      "jennikayne",
+      "nabis",
+      "zipcolimited"
+    ],
+    "role_family": {
+      "n": 260,
+      "accuracy": 0.9923076923076923,
+      "macro_f1": 0.9850536536811046,
+      "per_class": {
+        "people_ops": {
+          "support": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "finance": {
+          "support": 6,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.923076923076923
+        },
+        "frontline": {
+          "support": 93,
+          "precision": 0.9893617021276596,
+          "recall": 1.0,
+          "f1": 0.9946524064171123
+        },
+        "clinical_professional": {
+          "support": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "corporate": {
+          "support": 136,
+          "precision": 1.0,
+          "recall": 0.9852941176470589,
+          "f1": 0.9925925925925926
+        },
+        "not_a_role": {
+          "support": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "corporate -> finance": 1,
+        "corporate -> frontline": 1
+      }
+    },
+    "seniority": {
+      "n": 260,
+      "accuracy": 0.9769230769230769,
+      "macro_f1": 0.9281507775524003,
+      "per_class": {
+        "executive": {
+          "support": 5,
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1": 0.8333333333333333
+        },
+        "director": {
+          "support": 13,
+          "precision": 1.0,
+          "recall": 0.9230769230769231,
+          "f1": 0.9600000000000001
+        },
+        "manager": {
+          "support": 28,
+          "precision": 0.9,
+          "recall": 0.9642857142857143,
+          "f1": 0.9310344827586207
+        },
+        "individual": {
+          "support": 214,
+          "precision": 0.995260663507109,
+          "recall": 0.9813084112149533,
+          "f1": 0.988235294117647
+        }
+      },
+      "confusion": {
+        "director -> executive": 1,
+        "individual -> executive": 1,
+        "individual -> manager": 3,
+        "manager -> individual": 1
+      }
+    },
+    "errors": [
+      {
+        "company": "bythebayhealth",
+        "title": "Executive Assistant to the CEO",
+        "expected": [
+          "corporate",
+          "individual"
+        ],
+        "predicted": [
+          "corporate",
+          "executive"
+        ],
+        "why": {
+          "role_family": "corporate override phrase",
+          "seniority": "executive title"
+        }
+      },
+      {
+        "company": "bythebayhealth",
+        "title": "Hospice Nurse Case Manager",
+        "expected": [
+          "frontline",
+          "individual"
+        ],
+        "predicted": [
+          "frontline",
+          "manager"
+        ],
+        "why": {
+          "role_family": "frontline keyword",
+          "seniority": "people-manager title"
+        }
+      },
+      {
+        "company": "gusto",
+        "title": "Channel Partnerships Manager, Investor Ecosystems (VC & PE)",
+        "expected": [
+          "corporate",
+          "individual"
+        ],
+        "predicted": [
+          "corporate",
+          "manager"
+        ],
+        "why": {
+          "role_family": "default",
+          "seniority": "people-manager title"
+        }
+      },
+      {
+        "company": "gusto",
+        "title": "Future Opportunities: Retirement Client Relationship Manager",
+        "expected": [
+          "not_a_role",
+          "individual"
+        ],
+        "predicted": [
+          "not_a_role",
+          "manager"
+        ],
+        "why": {
+          "role_family": "not-a-role phrase",
+          "seniority": "people-manager title"
+        }
+      },
+      {
+        "company": "gusto",
+        "title": "IT Internal Controls",
+        "expected": [
+          "corporate",
+          "individual"
+        ],
+        "predicted": [
+          "finance",
+          "individual"
+        ],
+        "why": {
+          "role_family": "finance keyword",
+          "seniority": "default"
+        }
+      },
+      {
+        "company": "zipcolimited",
+        "title": "Assistant General Counsel",
+        "expected": [
+          "corporate",
+          "individual"
+        ],
+        "predicted": [
+          "frontline",
+          "individual"
+        ],
+        "why": {
+          "role_family": "frontline keyword",
+          "seniority": "default"
+        }
+      },
+      {
+        "company": "zipcolimited",
+        "title": "Director, Strategic Operations for US CEO",
+        "expected": [
+          "corporate",
+          "director"
+        ],
+        "predicted": [
+          "corporate",
+          "executive"
+        ],
+        "why": {
+          "role_family": "default",
+          "seniority": "executive title"
+        }
+      },
+      {
+        "company": "zipcolimited",
+        "title": "Group Product Manager (Direct-to-consumer)",
+        "expected": [
+          "corporate",
+          "manager"
+        ],
+        "predicted": [
+          "corporate",
+          "individual"
+        ],
+        "why": {
+          "role_family": "product/engineering title (domain words ignored)",
+          "seniority": "default"
+        }
+      }
+    ]
+  }
+}

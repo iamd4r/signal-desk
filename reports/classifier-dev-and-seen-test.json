@@ -1,0 +1,213 @@
+{
+  "dev": {
+    "companies": [
+      "amarok",
+      "boulevard",
+      "bythebayhealth",
+      "gusto",
+      "intowngolfclub",
+      "jennikayne",
+      "nabis",
+      "zipcolimited"
+    ],
+    "role_family": {
+      "n": 260,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "people_ops": {
+          "support": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "finance": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "frontline": {
+          "support": 93,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "clinical_professional": {
+          "support": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "corporate": {
+          "support": 136,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "not_a_role": {
+          "support": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {}
+    },
+    "seniority": {
+      "n": 260,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "executive": {
+          "support": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "director": {
+          "support": 13,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "manager": {
+          "support": 28,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "individual": {
+          "support": 214,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {}
+    },
+    "errors": []
+  },
+  "test": {
+    "companies": [
+      "day1academies",
+      "habitathealth",
+      "tpreducationllc",
+      "veritasvetpartners"
+    ],
+    "role_family": {
+      "n": 144,
+      "accuracy": 0.9930555555555556,
+      "macro_f1": 0.9950758129784019,
+      "per_class": {
+        "people_ops": {
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "finance": {
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "frontline": {
+          "support": 80,
+          "precision": 1.0,
+          "recall": 0.9875,
+          "f1": 0.9937106918238994
+        },
+        "clinical_professional": {
+          "support": 35,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "corporate": {
+          "support": 21,
+          "precision": 0.9545454545454546,
+          "recall": 1.0,
+          "f1": 0.9767441860465117
+        },
+        "not_a_role": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "frontline -> corporate": 1
+      }
+    },
+    "seniority": {
+      "n": 144,
+      "accuracy": 0.9930555555555556,
+      "macro_f1": 0.9791342952275249,
+      "per_class": {
+        "executive": {
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "director": {
+          "support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "manager": {
+          "support": 8,
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1": 0.9411764705882353
+        },
+        "individual": {
+          "support": 133,
+          "precision": 1.0,
+          "recall": 0.9924812030075187,
+          "f1": 0.9962264150943396
+        }
+      },
+      "confusion": {
+        "individual -> manager": 1
+      }
+    },
+    "errors": [
+      {
+        "company": "habitathealth",
+        "title": "RN Care Manager",
+        "expected": [
+          "frontline",
+          "individual"
+        ],
+        "predicted": [
+          "frontline",
+          "manager"
+        ],
+        "why": {
+          "role_family": "frontline keyword",
+          "seniority": "people-manager title"
+        }
+      },
+      {
+        "company": "veritasvetpartners",
+        "title": "Surgery Veterinary Assistants",
+        "expected": [
+          "frontline",
+          "individual"
+        ],
+        "predicted": [
+          "corporate",
+          "individual"
+        ],
+        "why": {
+          "role_family": "default",
+          "seniority": "default"
+        }
+      }
+    ]
+  }
+}
